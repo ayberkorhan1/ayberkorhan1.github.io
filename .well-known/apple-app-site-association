@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["D3ZB325BBS.com.harfdiven.app"],
+        "components": [
+          { "/": "/duello/*", "comment": "Harfdiven düello bağlantıları" }
+        ]
+      }
+    ]
+  }
+}
