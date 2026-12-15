@@ -4,7 +4,9 @@
       {
         "appIDs": ["D3ZB325BBS.com.harfdiven.app"],
         "components": [
-          { "/": "/duello/*", "comment": "Harfdiven düello bağlantıları" }
+          { "/": "/duello/*", "comment": "Harfdiven düello bağlantıları" },
+          { "/": "/g/*", "comment": "Harfdiven günün kelimesi bağlantısı" },
+          { "/": "/g", "comment": "Harfdiven günün kelimesi bağlantısı (eğik çizgisiz)" }
         ]
       }
     ]
